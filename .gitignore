@@ -1,2 +1,7 @@
 # AOC
 input.txt
+main
+
+# Added by cargo
+
+/target
